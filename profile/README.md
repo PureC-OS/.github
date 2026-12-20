@@ -1,4 +1,4 @@
-# PureC-OS
+# PureC OS
 
 <img src="./logo/purec-logo.svg" width="420">
 
