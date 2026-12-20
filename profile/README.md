@@ -13,4 +13,7 @@ PureC OS is an independent, open-source 64-bit operating system written from scr
 - `pkg` package manager and a native toolchain (GCC, binutils, NASM) that builds the kernel inside the OS itself
 - ARM64 (aarch64) port in progress
 
-**Repositories:** [PureC-OS](https://github.com/PureC-OS/PureC-OS) kernel [PureC-OS-Test-DIST](https://github.com/PureC-OS/PureC-OS-Test-DIST) distribution, desktop and ports [PureC-LibC](https://github.com/PureC-OS/PureC-LibC) C library
+**Repositories:**
+- [PureC-OS](https://github.com/PureC-OS/PureC-OS): kernel
+- [PureC-OS-Test-DIST](https://github.com/PureC-OS/PureC-OS-Test-DIST): distribution, desktop and ports
+- [PureC-LibC](https://github.com/PureC-OS/PureC-LibC): C library
